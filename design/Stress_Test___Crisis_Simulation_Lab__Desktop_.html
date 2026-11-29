@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "surface-container-low": "#141b2b", "secondary-fixed-dim": "#4edea3", "secondary": "#4edea3", "primary": "#4cd7f6", "surface-container-lowest": "#070e1d", "on-secondary-fixed-variant": "#005236", "on-secondary-fixed": "#002113", "inverse-primary": "#00687a", "on-primary-container": "#00424f", "on-primary": "#003640", "on-tertiary-container": "#7e000f", "surface-dim": "#0c1322", "secondary-container": "#00a572", "secondary-fixed": "#6ffbbe", "on-secondary-container": "#00311f", "on-background": "#dce2f7", "error-container": "#93000a", "surface-container-high": "#232a3a", "on-tertiary": "#68000a", "on-surface": "#dce2f7", "primary-container": "#06b6d4", "tertiary-fixed": "#ffdad7", "primary-fixed": "#acedff", "outline-variant": "#3d494c", "outline": "#869397", "on-tertiary-fixed-variant": "#930013", "surface-container": "#191f2f", "on-tertiary-fixed": "#410004", "tertiary-container": "#ff817a", "on-error-container": "#ffdad6", "surface-tint": "#4cd7f6", "error": "#ffb4ab", "inverse-surface": "#dce2f7", "surface": "#0c1322", "primary-fixed-dim": "#4cd7f6", "background": "#0c1322", "surface-bright": "#323949", "inverse-on-surface": "#293040", "surface-container-highest": "#2e3545", "on-primary-fixed": "#001f26", "on-primary-fixed-variant": "#004e5c", "on-surface-variant": "#bcc9cd", "tertiary-fixed-dim": "#ffb3ad", "on-error": "#690005", "on-secondary": "#003824", "surface-variant": "#2e3545", "tertiary": "#ffb3ad" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "margin": "1.5rem", "space-md": "0.75rem", "space-sm": "0.5rem", "gutter": "1rem", "space-lg": "1rem", "gutter-mobile": "0.5rem", "space-xl": "1.5rem", "space-xs": "0.25rem", "margin-mobile": "0.75rem" }, "fontFamily": { "headline-xl-mobile": ["Plus Jakarta Sans"], "body-sm": ["Inter"], "label-sm": ["Inter"], "headline-md": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "body-md": ["Inter"], "headline-xl": ["Plus Jakarta Sans"], "label-lg": ["Inter"], "headline-lg": ["Plus Jakarta Sans"], "label-md": ["Inter"], "body-lg": ["Inter"] }, "fontSize": { "headline-xl-mobile": ["30px", { "lineHeight": "36px", "letterSpacing": "-0.015em", "fontWeight": "700" }], "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }], "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "600" }], "headline-md": ["22px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "headline-sm": ["18px", { "lineHeight": "24px", "fontWeight": "600" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "headline-xl": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }], "headline-lg": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.015em", "fontWeight": "600" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }] } } } };</script></head><body class="bg-background font-body-md text-on-surface antialiased selection:bg-primary-container selection:text-on-primary-container min-h-screen"><aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-lowest z-50 flex flex-col justify-between py-space-lg shadow-[0_1px_8px_rgba(0,0,0,0.5)]"><div class="flex flex-col gap-space-lg"><div class="flex items-center gap-space-sm px-space-lg"><div class="w-8 h-8 rounded-lg bg-primary-container flex items-center justify-center text-on-primary-container"><span class="material-symbols-outlined text-[20px]">query_stats</span></div><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-primary tracking-tight font-bold">APEX QUANT</span><span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Institutional Desk</span></div></div><div class="px-space-lg"><div class="bg-surface-container-low rounded-lg p-space-sm flex flex-col gap-space-xs"><div class="flex items-center justify-between"><span class="font-label-sm text-label-sm text-outline uppercase">Paper Engine</span><span class="font-label-sm text-label-sm text-secondary bg-on-secondary-fixed-variant/40 px-space-xs py-0.5 rounded">ACTIVE</span></div><div class="font-headline-sm text-headline-sm text-on-surface font-semibold tabular-nums">$125,000.00 <span class="font-label-sm text-label-sm text-on-surface-variant font-normal">USD</span></div></div></div><nav class="flex flex-col gap-1 px-space-md" data-active-classes="bg-surface-container-high text-primary font-semibold"><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="overview-dashboard" href="#"><span class="material-symbols-outlined text-[18px]">space_dashboard</span><span>Overview / Dashboard</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="portfolio-holdings" href="#"><span class="material-symbols-outlined text-[18px]">pie_chart</span><span>Portfolio &amp; Holdings</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="rebalance-hub" href="#"><span class="material-symbols-outlined text-[18px]">balance</span><span>Rebalance Hub</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="stress-test-quant" href="#"><span class="material-symbols-outlined text-[18px]">biotech</span><span>Stress Test &amp; Quant</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="markets-charts" href="#"><span class="material-symbols-outlined text-[18px]">candlestick_chart</span><span>Markets &amp; Charts</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="api-settings" href="#"><span class="material-symbols-outlined text-[18px]">terminal</span><span>API &amp; Settings</span></a></nav></div><div class="px-space-md flex flex-col gap-space-sm"><div class="bg-surface-container-low rounded-lg p-space-sm flex items-center justify-between"><div class="flex items-center gap-space-xs"><span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span><span class="font-label-sm text-label-sm text-on-surface-variant">Gateway: CME FIX 4.4</span></div><span class="font-label-sm text-label-sm text-secondary tabular-nums">12ms</span></div></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface-container-low/90 backdrop-blur-xl z-40 flex items-center justify-between px-space-lg shadow-[0_1px_8px_rgba(0,0,0,0.3)]"><div class="flex items-center gap-space-md overflow-hidden"><div class="flex items-center gap-space-xs font-label-sm text-label-sm text-outline uppercase tracking-wider shrink-0"><span class="material-symbols-outlined text-[16px] text-primary">monitoring</span><span>Live Feed</span></div><div class="flex items-center gap-space-lg text-body-sm font-body-sm whitespace-nowrap overflow-x-auto py-1"><div class="flex items-center gap-space-xs"><span class="font-label-md text-label-md font-semibold text-on-surface">BTC/USD</span><span class="tabular-nums text-on-surface">67,420.50</span><span class="font-label-sm text-label-sm text-secondary bg-on-secondary-fixed-variant/30 px-space-xs rounded">+2.45%</span></div><div class="flex items-center gap-space-xs"><span class="font-label-md text-label-md font-semibold text-on-surface">ETH/USD</span><span class="tabular-nums text-on-surface">3,540.10</span><span class="font-label-sm text-label-sm text-secondary bg-on-secondary-fixed-variant/30 px-space-xs rounded">+1.82%</span></div><div class="flex items-center gap-space-xs"><span class="font-label-md text-label-md font-semibold text-on-surface">SOL/USD</span><span class="tabular-nums text-on-surface">178.65</span><span class="font-label-sm text-label-sm text-error bg-error-container/30 px-space-xs rounded">-0.78%</span></div><div class="flex items-center gap-space-xs"><span class="font-label-md text-label-md font-semibold text-on-surface">NDX QQQ</span><span class="tabular-nums text-on-surface">482.15</span><span class="font-label-sm text-label-sm text-secondary bg-on-secondary-fixed-variant/30 px-space-xs rounded">+0.42%</span></div><div class="flex items-center gap-space-xs"><span class="font-label-md text-label-md font-semibold text-on-surface">US 10Y</span><span class="tabular-nums text-on-surface">4.28%</span><span class="font-label-sm text-label-sm text-error bg-error-container/30 px-space-xs rounded">-0.03%</span></div></div></div><div class="flex items-center gap-space-md shrink-0"><button aria-label="Notifications" class="relative p-space-xs text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high rounded-lg transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-1 right-1 w-2 h-2 rounded-full bg-primary"></span></button><div class="h-6 w-px bg-outline-variant/40"></div><div class="flex items-center gap-space-sm pl-space-xs"><div class="flex flex-col text-right"><span class="font-label-md text-label-md text-on-surface font-semibold">V. Thorne</span><span class="font-label-sm text-label-sm text-outline">Chief Risk Officer</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="relative pt-16 bg-surface min-h-screen"><div class="flex flex-col w-full p-space-lg gap-space-lg">
+<!-- Top Command & Status Bar -->
+<div class="flex flex-col gap-space-md bg-surface-container-low rounded-xl p-space-lg shadow-xl relative overflow-hidden">
+<div class="absolute -right-24 -top-24 w-96 h-96 bg-primary/5 rounded-full blur-3xl pointer-events-none"></div>
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-sm flex-wrap">
+<span class="font-label-sm text-label-sm tracking-wider uppercase bg-primary/10 text-primary px-space-sm py-0.5 rounded-full font-semibold">INSTITUTIONAL QUANT SUITE</span>
+<span class="w-1.5 h-1.5 rounded-full bg-outline-variant"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-secondary">memory</span>
+            Active Model: Monte Carlo (10,000 Paths) + Historical Scenario Engine
+          </span>
+<span class="w-1.5 h-1.5 rounded-full bg-outline-variant"></span>
+<span class="font-label-sm text-label-sm text-secondary bg-on-secondary-fixed-variant/30 px-space-xs py-0.5 rounded">CALIBRATED: 12ms AGO</span>
+</div>
+<div class="flex items-center gap-space-md">
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight font-bold">Stress Test &amp; Black Swan Simulator</h1>
+<span class="material-symbols-outlined text-primary text-[24px]">verified_user</span>
+</div>
+</div>
+<!-- Action Utilities -->
+<div class="flex items-center gap-space-sm">
+<button class="flex items-center gap-space-xs bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md px-space-md py-space-sm rounded-lg shadow-md transition-all active:scale-98" id="run-sim-btn">
+<span class="material-symbols-outlined text-[18px]">play_circle</span>
+<span>Run Custom Simulation</span>
+</button>
+<button class="flex items-center gap-space-xs bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-md text-label-md px-space-md py-space-sm rounded-lg transition-colors">
+<span class="material-symbols-outlined text-[18px]">picture_as_pdf</span>
+<span>Export PDF Audit</span>
+</button>
+</div>
+</div>
+<!-- Scenario Selector Pills -->
+<div class="flex items-center gap-space-xs overflow-x-auto pb-1 pt-space-xs">
+<span class="font-label-sm text-label-sm uppercase text-outline shrink-0 mr-space-xs">Crisis Scenarios:</span>
+<button class="scenario-btn active flex items-center gap-space-xs px-space-md py-space-xs rounded-full font-label-sm text-label-sm bg-primary text-on-primary font-semibold transition-all">
+<span class="w-2 h-2 rounded-full bg-surface-container-lowest"></span>
+<span>2020 COVID Flash Crash (Active)</span>
+</button>
+<button class="scenario-btn flex items-center gap-space-xs px-space-md py-space-xs rounded-full font-label-sm text-label-sm bg-surface-container-high hover:bg-surface-container-highest text-on-surface-variant hover:text-on-surface transition-all">
+<span>Dot-Com Crash 2000</span>
+</button>
+<button class="scenario-btn flex items-center gap-space-xs px-space-md py-space-xs rounded-full font-label-sm text-label-sm bg-surface-container-high hover:bg-surface-container-highest text-on-surface-variant hover:text-on-surface transition-all">
+<span>Crypto Winter 2022</span>
+</button>
+<button class="scenario-btn flex items-center gap-space-xs px-space-md py-space-xs rounded-full font-label-sm text-label-sm bg-surface-container-high hover:bg-surface-container-highest text-on-surface-variant hover:text-on-surface transition-all">
+<span>1970s Stagflation</span>
+</button>
+<button class="scenario-btn flex items-center gap-space-xs px-space-md py-space-xs rounded-full font-label-sm text-label-sm bg-surface-container-high hover:bg-surface-container-highest text-on-surface-variant hover:text-on-surface transition-all">
+<span>Liquidity Crunch &amp; Bank Run</span>
+</button>
+</div>
+<!-- Top KPI Grid -->
+<div class="grid grid-cols-2 md:grid-cols-5 gap-space-sm pt-space-xs">
+<div class="bg-surface-container rounded-lg p-space-sm flex flex-col justify-between">
+<div class="flex items-center justify-between text-outline">
+<span class="font-label-sm text-label-sm uppercase">Baseline Drawdown</span>
+<span class="material-symbols-outlined text-[16px] text-primary">show_chart</span>
+</div>
+<div class="mt-space-xs flex items-baseline gap-space-xs">
+<span class="font-headline-md text-headline-md text-on-surface font-bold tabular-nums">-8.4%</span>
+<span class="font-label-sm text-label-sm text-secondary bg-on-secondary-fixed-variant/30 px-1 rounded font-medium">95% Conf</span>
+</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant mt-1">Normal drift parameter</div>
+</div>
+<div class="bg-surface-container rounded-lg p-space-sm flex flex-col justify-between">
+<div class="flex items-center justify-between text-outline">
+<span class="font-label-sm text-label-sm uppercase">Worst-Case Historical</span>
+<span class="material-symbols-outlined text-[16px] text-error">warning</span>
+</div>
+<div class="mt-space-xs flex items-baseline gap-space-xs">
+<span class="font-headline-md text-headline-md text-error font-bold tabular-nums">-34.8%</span>
+<span class="font-label-sm text-label-sm text-error bg-error-container/30 px-1 rounded font-medium">COVID-20</span>
+</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant mt-1">vs S&amp;P Benchmark -52.4%</div>
+</div>
+<div class="bg-surface-container rounded-lg p-space-sm flex flex-col justify-between">
+<div class="flex items-center justify-between text-outline">
+<span class="font-label-sm text-label-sm uppercase">Recovery Horizon</span>
+<span class="material-symbols-outlined text-[16px] text-secondary">update</span>
+</div>
+<div class="mt-space-xs flex items-baseline gap-space-xs">
+<span class="font-headline-md text-headline-md text-on-surface font-bold tabular-nums">14 Days</span>
+<span class="font-label-sm text-label-sm text-secondary bg-on-secondary-fixed-variant/30 px-1 rounded font-medium">-48% Time</span>
+</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant mt-1">Dynamic rebalance enabled</div>
+</div>
+<div class="bg-surface-container rounded-lg p-space-sm flex flex-col justify-between">
+<div class="flex items-center justify-between text-outline">
+<span class="font-label-sm text-label-sm uppercase">VaR (99% / 1-Day)</span>
+<span class="material-symbols-outlined text-[16px] text-primary">shield</span>
+</div>
+<div class="mt-space-xs flex items-baseline gap-space-xs">
+<span class="font-headline-md text-headline-md text-on-surface font-bold tabular-nums">$4,120</span>
+<span class="font-label-sm text-label-sm text-outline font-mono">USD</span>
+</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant mt-1">3.30% of total capital</div>
+</div>
+<div class="bg-surface-container rounded-lg p-space-sm flex flex-col justify-between">
+<div class="flex items-center justify-between text-outline">
+<span class="font-label-sm text-label-sm uppercase">Sharpe (Stress-Adj)</span>
+<span class="material-symbols-outlined text-[16px] text-secondary">trending_up</span>
+</div>
+<div class="mt-space-xs flex items-baseline gap-space-xs">
+<span class="font-headline-md text-headline-md text-secondary font-bold tabular-nums">1.42</span>
+<span class="font-label-sm text-label-sm text-secondary bg-on-secondary-fixed-variant/30 px-1 rounded font-medium">+0.38 Alpha</span>
+</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant mt-1">Risk-free hurdle: 4.25%</div>
+</div>
+</div>
+</div>
+<!-- Main Body Grid: 65% Left / 35% Right -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg">
+<!-- Left Column: Simulation & Comparative Suite (lg:col-span-8 / ~67%) -->
+<div class="lg:col-span-8 flex flex-col gap-space-lg">
+<!-- Interactive Drawdown Chart Pod -->
+<div class="bg-surface-container-low rounded-xl p-space-lg shadow-xl flex flex-col gap-space-md">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">Crisis Trajectory &amp; Comparative Drawdown</span>
+<span class="font-label-sm text-label-sm bg-surface-container-high text-primary px-space-xs rounded font-mono">T+60 DAYS</span>
+</div>
+<span class="font-body-sm text-body-sm text-outline">Stress simulation benchmarked against 2020 COVID Liquidity Shocks</span>
+</div>
+<!-- Legend & View Controls -->
+<div class="flex items-center gap-space-md">
+<div class="flex items-center gap-space-xs text-body-sm font-body-sm">
+<span class="w-3 h-1 bg-primary rounded-full"></span>
+<span class="text-on-surface font-medium">Apex Portfolio</span>
+</div>
+<div class="flex items-center gap-space-xs text-body-sm font-body-sm">
+<span class="w-3 h-1 bg-error rounded-full"></span>
+<span class="text-outline">S&amp;P 500 / TradFi</span>
+</div>
+<div class="flex items-center gap-space-xs text-body-sm font-body-sm">
+<span class="w-3 h-1 bg-surface-bright rounded-full"></span>
+<span class="text-outline">Unhedged Crypto</span>
+</div>
+</div>
+</div>
+<!-- SVG Interactive Chart Visual -->
+<div class="relative w-full h-72 bg-surface-container-lowest rounded-lg p-space-md flex flex-col justify-between overflow-hidden">
+<!-- Background Grid Lines -->
+<div class="absolute inset-0 flex flex-col justify-between p-space-md pointer-events-none opacity-20">
+<div class="w-full h-px bg-outline"></div>
+<div class="w-full h-px bg-outline"></div>
+<div class="w-full h-px bg-outline"></div>
+<div class="w-full h-px bg-outline"></div>
+<div class="w-full h-px bg-outline"></div>
+</div>
+<!-- Y-Axis Labels -->
+<div class="absolute left-2 top-2 bottom-2 flex flex-col justify-between font-label-sm text-label-sm text-outline tabular-nums pointer-events-none">
+<span>0.0%</span>
+<span>-15.0%</span>
+<span>-30.0%</span>
+<span>-45.0%</span>
+<span>-60.0%</span>
+</div>
+<!-- SVG Curves -->
+<div class="relative w-full h-full pl-10 pr-2 pt-2">
+<svg class="w-full h-full overflow-visible" preserveaspectratio="none" viewbox="0 0 700 240">
+<defs>
+<!-- Cyan Gradient for Apex -->
+<lineargradient id="apexGrad" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#4cd7f6" stop-opacity="0.35"></stop>
+<stop offset="100%" stop-color="#4cd7f6" stop-opacity="0.0"></stop>
+</lineargradient>
+<!-- Crimson Gradient for S&P -->
+<lineargradient id="spGrad" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#ffb4ab" stop-opacity="0.2"></stop>
+<stop offset="100%" stop-color="#ffb4ab" stop-opacity="0.0"></stop>
+</lineargradient>
+</defs>
+<!-- Day 14 Event Line: Dynamic Rebalance Kick-in -->
+<line opacity="0.4" stroke="#869397" stroke-dasharray="4 4" stroke-width="1" x1="280" x2="280" y1="0" y2="240"></line>
+<text fill="#4cd7f6" font-family="Inter" font-size="10" font-weight="600" x="285" y="20">REBALANCE TRIGGER (Day 14)</text>
+<!-- Unhedged Crypto Curve (Gray/Ghost) -->
+<path d="M 0 10 Q 70 80 140 130 T 280 190 T 420 210 T 560 170 T 700 130" fill="none" stroke="#3d494c" stroke-dasharray="2 2" stroke-width="1.5"></path>
+<!-- S&P 500 / TradFi Curve (Crimson) -->
+<path d="M 0 10 Q 70 60 140 100 T 280 150 T 420 160 T 560 120 T 700 80" fill="none" opacity="0.8" stroke="#ffb4ab" stroke-width="2"></path>
+<!-- Apex Portfolio Fill Area -->
+<path d="M 0 10 Q 70 45 140 70 T 280 95 T 380 75 T 480 40 T 700 15 L 700 240 L 0 240 Z" fill="url(#apexGrad)"></path>
+<!-- Apex Quant Portfolio Path (Luminous Cyan) -->
+<path d="M 0 10 Q 70 45 140 70 T 280 95 T 380 75 T 480 40 T 700 15" fill="none" stroke="#4cd7f6" stroke-width="3"></path>
+<!-- High Watermark & Trough Marker Dots -->
+<circle cx="280" cy="95" fill="#0c1322" r="4" stroke="#4cd7f6" stroke-width="2"></circle>
+<circle cx="280" cy="150" fill="#0c1322" r="4" stroke="#ffb4ab" stroke-width="2"></circle>
+<!-- Annotation Card over Apex Trough -->
+<g transform="translate(170, 48)">
+<rect fill="#191f2f" height="38" opacity="0.95" rx="4" stroke="#4cd7f6" stroke-width="0.75" width="105"></rect>
+<text fill="#bcc9cd" font-family="Inter" font-size="9" x="8" y="16">Apex Min: -24.8%</text>
+<text fill="#4edea3" font-family="Inter" font-size="9" font-weight="600" x="8" y="30">+27.6% Outperf.</text>
+</g>
+</svg>
+</div>
+<!-- X-Axis Labels -->
+<div class="flex justify-between pl-10 pr-2 pt-1 font-label-sm text-label-sm text-outline tabular-nums">
+<span>T-0</span>
+<span>T+10</span>
+<span>T+20</span>
+<span>T+30</span>
+<span>T+40</span>
+<span>T+50</span>
+<span>T+60 Days</span>
+</div>
+</div>
+<!-- Metric micro-strip beneath chart -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-sm bg-surface-container rounded-lg p-space-sm">
+<div class="flex items-center gap-space-sm">
+<span class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">compress</span>
+</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-outline">Peak Drift Compression</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold tabular-nums">4.2% Max Drift</span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-outline">Hedging Efficiency Ratio</span>
+<span class="font-label-md text-label-md text-secondary font-semibold tabular-nums">91.4% Absorbed</span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">lock_clock</span>
+</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-outline">Time-to-Par Recovery</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold tabular-nums">14 Trading Days</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Historical Crisis Matrix Table -->
+<div class="bg-surface-container-low rounded-xl p-space-lg shadow-xl flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex flex-col">
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">Historical Crisis Stress Matrix</h2>
+<span class="font-body-sm text-body-sm text-outline">Side-by-side empirical backtest with simulated institutional rebalance rules</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-mono bg-surface-container px-space-sm py-1 rounded">5 MODELS ACTIVE</span>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left font-body-sm text-body-sm">
+<thead>
+<tr class="text-outline font-label-sm text-label-sm uppercase bg-surface-container-lowest/50">
+<th class="py-space-sm px-space-md rounded-l">Scenario Name</th>
+<th class="py-space-sm px-space-sm">TradFi / Benchmark</th>
+<th class="py-space-sm px-space-sm">Apex Portfolio</th>
+<th class="py-space-sm px-space-sm">Alpha Cushion</th>
+<th class="py-space-sm px-space-sm">Hedge Efficiency</th>
+<th class="py-space-sm px-space-md rounded-r text-right">Recovery Horizon</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/10">
+<!-- Row 1: COVID (Active) -->
+<tr class="bg-primary/5 hover:bg-primary/10 transition-colors">
+<td class="py-space-md px-space-md font-semibold text-on-surface flex items-center gap-space-xs">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span>2020 COVID Flash Crash</span>
+<span class="font-label-sm text-label-sm bg-primary text-on-primary px-1 rounded ml-1 font-bold">ACTIVE</span>
+</td>
+<td class="py-space-md px-space-sm text-error font-medium tabular-nums">-52.4%</td>
+<td class="py-space-md px-space-sm text-on-surface font-bold tabular-nums">-24.8%</td>
+<td class="py-space-md px-space-sm text-secondary font-semibold tabular-nums">+27.6%</td>
+<td class="py-space-md px-space-sm">
+<div class="flex items-center gap-2">
+<div class="w-16 h-1.5 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="w-[91%] h-full bg-secondary"></div>
+</div>
+<span class="font-label-sm text-label-sm tabular-nums text-on-surface">91.4%</span>
+</div>
+</td>
+<td class="py-space-md px-space-md text-right tabular-nums text-on-surface font-medium">14 Days</td>
+</tr>
+<!-- Row 2: Dot-Com Crash -->
+<tr class="hover:bg-surface-container transition-colors">
+<td class="py-space-md px-space-md font-medium text-on-surface flex items-center gap-space-xs">
+<span class="w-2 h-2 rounded-full bg-outline-variant"></span>
+<span>Dot-Com Tech Bubble (2000)</span>
+</td>
+<td class="py-space-md px-space-sm text-error font-medium tabular-nums">-78.2%</td>
+<td class="py-space-md px-space-sm text-on-surface font-semibold tabular-nums">-31.2%</td>
+<td class="py-space-md px-space-sm text-secondary font-semibold tabular-nums">+47.0%</td>
+<td class="py-space-md px-space-sm">
+<div class="flex items-center gap-2">
+<div class="w-16 h-1.5 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="w-[86%] h-full bg-secondary"></div>
+</div>
+<span class="font-label-sm text-label-sm tabular-nums text-on-surface">86.2%</span>
+</div>
+</td>
+<td class="py-space-md px-space-md text-right tabular-nums text-on-surface-variant">38 Days</td>
+</tr>
+<!-- Row 3: Crypto Winter 2022 -->
+<tr class="hover:bg-surface-container transition-colors">
+<td class="py-space-md px-space-md font-medium text-on-surface flex items-center gap-space-xs">
+<span class="w-2 h-2 rounded-full bg-outline-variant"></span>
+<span>Crypto Winter Deleveraging (2022)</span>
+</td>
+<td class="py-space-md px-space-sm text-error font-medium tabular-nums">-74.6%</td>
+<td class="py-space-md px-space-sm text-on-surface font-semibold tabular-nums">-29.5%</td>
+<td class="py-space-md px-space-sm text-secondary font-semibold tabular-nums">+45.1%</td>
+<td class="py-space-md px-space-sm">
+<div class="flex items-center gap-2">
+<div class="w-16 h-1.5 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="w-[88%] h-full bg-secondary"></div>
+</div>
+<span class="font-label-sm text-label-sm tabular-nums text-on-surface">88.5%</span>
+</div>
+</td>
+<td class="py-space-md px-space-md text-right tabular-nums text-on-surface-variant">29 Days</td>
+</tr>
+<!-- Row 4: 1970s Stagflation -->
+<tr class="hover:bg-surface-container transition-colors">
+<td class="py-space-md px-space-md font-medium text-on-surface flex items-center gap-space-xs">
+<span class="w-2 h-2 rounded-full bg-outline-variant"></span>
+<span>1970s Stagflation &amp; Rate Shock</span>
+</td>
+<td class="py-space-md px-space-sm text-error font-medium tabular-nums">-44.1%</td>
+<td class="py-space-md px-space-sm text-on-surface font-semibold tabular-nums">-18.3%</td>
+<td class="py-space-md px-space-sm text-secondary font-semibold tabular-nums">+25.8%</td>
+<td class="py-space-md px-space-sm">
+<div class="flex items-center gap-2">
+<div class="w-16 h-1.5 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="w-[79%] h-full bg-secondary"></div>
+</div>
+<span class="font-label-sm text-label-sm tabular-nums text-on-surface">79.1%</span>
+</div>
+</td>
+<td class="py-space-md px-space-md text-right tabular-nums text-on-surface-variant">21 Days</td>
+</tr>
+<!-- Row 5: Liquidity Crunch -->
+<tr class="hover:bg-surface-container transition-colors">
+<td class="py-space-md px-space-md font-medium text-on-surface flex items-center gap-space-xs">
+<span class="w-2 h-2 rounded-full bg-outline-variant"></span>
+<span>Global Bank Run &amp; Repo Freeze</span>
+</td>
+<td class="py-space-md px-space-sm text-error font-medium tabular-nums">-38.7%</td>
+<td class="py-space-md px-space-sm text-on-surface font-semibold tabular-nums">-12.1%</td>
+<td class="py-space-md px-space-sm text-secondary font-semibold tabular-nums">+26.6%</td>
+<td class="py-space-md px-space-sm">
+<div class="flex items-center gap-2">
+<div class="w-16 h-1.5 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="w-[94%] h-full bg-secondary"></div>
+</div>
+<span class="font-label-sm text-label-sm tabular-nums text-on-surface">94.3%</span>
+</div>
+</td>
+<td class="py-space-md px-space-md text-right tabular-nums text-on-surface-variant">9 Days</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- Dynamic Monte Carlo Distribution Pod -->
+<div class="bg-surface-container-low rounded-xl p-space-lg shadow-xl flex flex-col gap-space-md">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm">
+<div class="flex flex-col">
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">Monte Carlo Terminal Distribution (10k Iterations)</h2>
+<span class="font-body-sm text-body-sm text-outline">Stochastic regime shifts evaluated under high volatility condition (VIX &gt; 45)</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="font-label-sm text-label-sm text-on-surface bg-surface-container px-space-sm py-1 rounded">Gaussian Copula + Jump Diffusion</span>
+</div>
+</div>
+<!-- Distribution Percentile Cards -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-sm">
+<!-- 5th Percentile -->
+<div class="bg-surface-container rounded-lg p-space-md flex flex-col gap-space-xs">
+<div class="flex items-center justify-between text-outline">
+<span class="font-label-sm text-label-sm uppercase font-semibold">5th Percentile (Severe Tail)</span>
+<span class="material-symbols-outlined text-[16px] text-error">priority_high</span>
+</div>
+<div class="font-headline-md text-headline-md text-error font-bold tabular-nums">$96,850.00</div>
+<div class="flex items-center justify-between font-body-sm text-body-sm mt-1">
+<span class="text-on-surface-variant">Max Portfolio Shock:</span>
+<span class="text-error font-semibold tabular-nums">-22.52%</span>
+</div>
+<div class="w-full bg-surface-container-highest h-1 rounded-full overflow-hidden mt-1">
+<div class="w-[22%] h-full bg-error"></div>
+</div>
+</div>
+<!-- 50th Percentile -->
+<div class="bg-surface-container rounded-lg p-space-md flex flex-col gap-space-xs">
+<div class="flex items-center justify-between text-outline">
+<span class="font-label-sm text-label-sm uppercase font-semibold">50th Percentile (Median)</span>
+<span class="material-symbols-outlined text-[16px] text-primary">equalizer</span>
+</div>
+<div class="font-headline-md text-headline-md text-on-surface font-bold tabular-nums">$128,420.00</div>
+<div class="flex items-center justify-between font-body-sm text-body-sm mt-1">
+<span class="text-on-surface-variant">Expected Terminal:</span>
+<span class="text-secondary font-semibold tabular-nums">+2.74%</span>
+</div>
+<div class="w-full bg-surface-container-highest h-1 rounded-full overflow-hidden mt-1">
+<div class="w-[52%] h-full bg-primary"></div>
+</div>
+</div>
+<!-- 95th Percentile -->
+<div class="bg-surface-container rounded-lg p-space-md flex flex-col gap-space-xs">
+<div class="flex items-center justify-between text-outline">
+<span class="font-label-sm text-label-sm uppercase font-semibold">95th Percentile (Bull Resilient)</span>
+<span class="material-symbols-outlined text-[16px] text-secondary">trending_up</span>
+</div>
+<div class="font-headline-md text-headline-md text-secondary font-bold tabular-nums">$149,600.00</div>
+<div class="flex items-center justify-between font-body-sm text-body-sm mt-1">
+<span class="text-on-surface-variant">Rebound Alpha:</span>
+<span class="text-secondary font-semibold tabular-nums">+19.68%</span>
+</div>
+<div class="w-full bg-surface-container-highest h-1 rounded-full overflow-hidden mt-1">
+<div class="w-[95%] h-full bg-secondary"></div>
+</div>
+</div>
+</div>
+<!-- Inline Histogram Bar Visual -->
+<div class="bg-surface-container-lowest rounded-lg p-space-md flex flex-col gap-space-xs">
+<div class="flex items-center justify-between text-label-sm font-label-sm text-outline">
+<span>TERMINAL PROBABILITY DENSITY CURVE</span>
+<span class="text-primary font-mono">10,000 SCENARIO RUNS</span>
+</div>
+<div class="h-20 flex items-end gap-1.5 pt-2">
+<div class="w-full bg-error/40 h-[15%] rounded-t hover:bg-error transition-all" title="&lt;$90k (0.8%)"></div>
+<div class="w-full bg-error/60 h-[28%] rounded-t hover:bg-error transition-all" title="$95k (2.4%)"></div>
+<div class="w-full bg-error/80 h-[45%] rounded-t hover:bg-error transition-all" title="$100k (6.2%)"></div>
+<div class="w-full bg-primary/40 h-[65%] rounded-t hover:bg-primary transition-all" title="$110k (14.1%)"></div>
+<div class="w-full bg-primary/70 h-[88%] rounded-t hover:bg-primary transition-all" title="$120k (22.8%)"></div>
+<div class="w-full bg-primary h-[100%] rounded-t hover:bg-primary transition-all" title="$125k (Median - 26.5%)"></div>
+<div class="w-full bg-secondary/80 h-[82%] rounded-t hover:bg-secondary transition-all" title="$135k (16.2%)"></div>
+<div class="w-full bg-secondary/60 h-[52%] rounded-t hover:bg-secondary transition-all" title="$140k (7.3%)"></div>
+<div class="w-full bg-secondary/40 h-[24%] rounded-t hover:bg-secondary transition-all" title="$150k (2.8%)"></div>
+<div class="w-full bg-secondary/30 h-[10%] rounded-t hover:bg-secondary transition-all" title="&gt;$160k (0.9%)"></div>
+</div>
+<div class="flex justify-between font-label-sm text-label-sm text-outline pt-1">
+<span>$85k (Extreme Tail)</span>
+<span class="text-primary font-semibold">$125,000 (Current Par)</span>
+<span>$165k (Recovery Surge)</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Stress Stressors, Asset Sensitivity & Rebalance Hedging (lg:col-span-4 / ~33%) -->
+<div class="lg:col-span-4 flex flex-col gap-space-lg">
+<!-- Asset Vulnerability Breakdown Card -->
+<div class="bg-surface-container-low rounded-xl p-space-lg shadow-xl flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex flex-col">
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">Asset Vulnerability</h2>
+<span class="font-body-sm text-body-sm text-outline">Stress Beta &amp; Standalone Drawdown Risk</span>
+</div>
+<span class="material-symbols-outlined text-outline">hub</span>
+</div>
+<div class="flex flex-col gap-space-sm">
+<!-- Item 1: NVDA -->
+<div class="bg-surface-container rounded-lg p-space-sm flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-md text-label-md font-bold text-on-surface">NVDA</span>
+<span class="font-label-sm text-label-sm text-outline bg-surface-container-high px-1 rounded">Beta 1.65</span>
+</div>
+<span class="font-label-sm text-label-sm text-error bg-error-container/30 px-space-xs py-0.5 rounded font-semibold">HIGH SENSITIVITY</span>
+</div>
+<div class="flex items-center justify-between text-body-sm font-body-sm">
+<span class="text-on-surface-variant">Projected Unhedged Shock:</span>
+<span class="text-error font-semibold tabular-nums">-28.4%</span>
+</div>
+<div class="w-full bg-surface-container-highest h-1.5 rounded-full overflow-hidden">
+<div class="w-[85%] h-full bg-error"></div>
+</div>
+<div class="flex items-center justify-between font-label-sm text-label-sm text-outline">
+<span>Allocation: 25.0%</span>
+<span class="text-on-surface-variant">Drift Band: ±5.0%</span>
+</div>
+</div>
+<!-- Item 2: ETH & SOL -->
+<div class="bg-surface-container rounded-lg p-space-sm flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-md text-label-md font-bold text-on-surface">ETH &amp; SOL Basket</span>
+<span class="font-label-sm text-label-sm text-outline bg-surface-container-high px-1 rounded">Beta 1.82</span>
+</div>
+<span class="font-label-sm text-label-sm text-error bg-error-container/30 px-space-xs py-0.5 rounded font-semibold">VOLATILE</span>
+</div>
+<div class="flex items-center justify-between text-body-sm font-body-sm">
+<span class="text-on-surface-variant">Drawdown Buffer:</span>
+<span class="text-secondary font-semibold tabular-nums">ACTIVE (Mitigates 42%)</span>
+</div>
+<div class="w-full bg-surface-container-highest h-1.5 rounded-full overflow-hidden">
+<div class="w-[72%] h-full bg-tertiary-container"></div>
+</div>
+<div class="flex items-center justify-between font-label-sm text-label-sm text-outline">
+<span>Allocation: 22.5%</span>
+<span class="text-secondary">Floor: $2,840 ETH</span>
+</div>
+</div>
+<!-- Item 3: BTC Reserve -->
+<div class="bg-surface-container rounded-lg p-space-sm flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-md text-label-md font-bold text-on-surface">BTC Core Reserve</span>
+<span class="font-label-sm text-label-sm text-outline bg-surface-container-high px-1 rounded">Beta 1.15</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary bg-primary/10 px-space-xs py-0.5 rounded font-semibold">MODERATE</span>
+</div>
+<div class="flex items-center justify-between text-body-sm font-body-sm">
+<span class="text-on-surface-variant">Est. Shock Drawdown:</span>
+<span class="text-on-surface font-semibold tabular-nums">-14.2%</span>
+</div>
+<div class="w-full bg-surface-container-highest h-1.5 rounded-full overflow-hidden">
+<div class="w-[45%] h-full bg-primary"></div>
+</div>
+<div class="flex items-center justify-between font-label-sm text-label-sm text-outline">
+<span>Allocation: 35.0%</span>
+<span class="text-on-surface-variant">Hedge: Inverse CME Short</span>
+</div>
+</div>
+<!-- Item 4: USD Yield Vault -->
+<div class="bg-surface-container rounded-lg p-space-sm flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-md text-label-md font-bold text-on-surface">USD Yield Vault</span>
+<span class="font-label-sm text-label-sm text-secondary bg-on-secondary-fixed-variant/30 px-1 rounded">Beta 0.00</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary bg-on-secondary-fixed-variant/40 px-space-xs py-0.5 rounded font-semibold">FORTRESS CASH</span>
+</div>
+<div class="flex items-center justify-between text-body-sm font-body-sm">
+<span class="text-on-surface-variant">5.2% APY Yield Buffer:</span>
+<span class="text-secondary font-semibold tabular-nums">+$3,015 Liquidity</span>
+</div>
+<div class="w-full bg-surface-container-highest h-1.5 rounded-full overflow-hidden">
+<div class="w-[100%] h-full bg-secondary"></div>
+</div>
+<div class="flex items-center justify-between font-label-sm text-label-sm text-outline">
+<span>Allocation: 17.5%</span>
+<span class="text-secondary">Instant Rebalance Fuel</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Automated Hedging & Buffer Recommendations -->
+<div class="bg-surface-container-low rounded-xl p-space-lg shadow-xl flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex flex-col">
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">Dynamic Rebalance Hedging</h2>
+<span class="font-body-sm text-body-sm text-outline">Algorithmic risk triggers during severe market dislocations</span>
+</div>
+<span class="material-symbols-outlined text-secondary">tune</span>
+</div>
+<!-- Active Trigger Info Box -->
+<div class="bg-surface-container rounded-lg p-space-md flex flex-col gap-space-xs border-l-2 border-primary">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline uppercase font-semibold">Active Algorithmic Rule</span>
+<span class="font-label-sm text-label-sm text-secondary font-mono">MITIGATES -22.4%</span>
+</div>
+<div class="font-label-md text-label-md text-on-surface font-semibold">Dynamic Drift Band: ±7.5% Threshold</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Prevents costly premature whipsaws in low-liquidity shocks while ensuring rebalance orders fire if volatility expands past normal deviations.
+          </p>
+</div>
+<!-- Interactive Stress Mitigation Toggles -->
+<div class="flex flex-col gap-space-sm pt-space-xs">
+<!-- Toggle 1 -->
+<label class="flex items-start justify-between gap-space-sm p-space-sm rounded-lg bg-surface-container hover:bg-surface-container-high transition-colors cursor-pointer">
+<div class="flex flex-col gap-0.5">
+<span class="font-label-md text-label-md text-on-surface font-medium">Auto-Widen Band to ±10% on Black Swan</span>
+<span class="font-body-sm text-body-sm text-outline">Conserves gas &amp; slippage when spread &gt; 120 bps</span>
+</div>
+<input checked="" class="mt-1 w-4 h-4 rounded text-primary focus:ring-0 bg-surface-container-highest accent-primary cursor-pointer" type="checkbox"/>
+</label>
+<!-- Toggle 2 -->
+<label class="flex items-start justify-between gap-space-sm p-space-sm rounded-lg bg-surface-container hover:bg-surface-container-high transition-colors cursor-pointer">
+<div class="flex flex-col gap-0.5">
+<span class="font-label-md text-label-md text-on-surface font-medium">Instant Yield Sweep to 25% Cash</span>
+<span class="font-body-sm text-body-sm text-outline">Auto-liquidates risk assets if VIX breaches 50 threshold</span>
+</div>
+<input class="mt-1 w-4 h-4 rounded text-primary focus:ring-0 bg-surface-container-highest accent-primary cursor-pointer" type="checkbox"/>
+</label>
+<!-- Toggle 3 -->
+<label class="flex items-start justify-between gap-space-sm p-space-sm rounded-lg bg-surface-container hover:bg-surface-container-high transition-colors cursor-pointer">
+<div class="flex flex-col gap-0.5">
+<span class="font-label-md text-label-md text-on-surface font-medium">Auto-Execute Micro-Rebalancing Bins</span>
+<span class="font-body-sm text-body-sm text-outline">Splits large rebalance blocks into 8 TWAP tranches</span>
+</div>
+<input checked="" class="mt-1 w-4 h-4 rounded text-primary focus:ring-0 bg-surface-container-highest accent-primary cursor-pointer" type="checkbox"/>
+</label>
+</div>
+<!-- Execution Actions -->
+<div class="flex flex-col gap-space-xs pt-space-xs">
+<button class="w-full flex items-center justify-center gap-space-xs bg-secondary-container hover:bg-secondary text-on-secondary font-label-md text-label-md py-space-sm rounded-lg font-semibold transition-all shadow-md active:scale-98" id="apply-defensive-btn">
+<span class="material-symbols-outlined text-[18px]">security_update_good</span>
+<span>Apply Defensive Preset to Live Sandbox</span>
+</button>
+<button class="w-full flex items-center justify-center gap-space-xs bg-surface-container hover:bg-surface-container-highest text-on-surface-variant hover:text-on-surface font-label-md text-label-md py-space-sm rounded-lg transition-colors">
+<span class="material-symbols-outlined text-[18px]">restart_alt</span>
+<span>Reset Stress Baseline Parameters</span>
+</button>
+</div>
+</div>
+<!-- Real-Time Risk Officer Signature Pod -->
+<div class="bg-surface-container-low rounded-xl p-space-md shadow-xl flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">verified</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-outline uppercase">Risk Desk Validation</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">Institutional Grade A+</span>
+</div>
+</div>
+<div class="text-right">
+<span class="font-label-sm text-label-sm text-secondary bg-on-secondary-fixed-variant/30 px-space-xs py-0.5 rounded font-mono">PASSED</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+  (function() {
+    // Scenario Pills Interactivity
+    const scenarioButtons = document.querySelectorAll('.scenario-btn');
+    scenarioButtons.forEach(btn => {
+      btn.addEventListener('click', function() {
+        scenarioButtons.forEach(b => {
+          b.classList.remove('bg-primary', 'text-on-primary', 'font-semibold');
+          b.classList.add('bg-surface-container-high', 'text-on-surface-variant');
+          const dot = b.querySelector('.w-2');
+          if (dot) dot.remove();
+        });
+        this.classList.remove('bg-surface-container-high', 'text-on-surface-variant');
+        this.classList.add('bg-primary', 'text-on-primary', 'font-semibold');
+        
+        // Add active dot if not present
+        if (!this.querySelector('.w-2')) {
+          const dot = document.createElement('span');
+          dot.className = 'w-2 h-2 rounded-full bg-surface-container-lowest mr-1.5';
+          this.prepend(dot);
+        }
+      });
+    });
+
+    // Run Simulation Simulation Feedback
+    const runBtn = document.getElementById('run-sim-btn');
+    if (runBtn) {
+      runBtn.addEventListener('click', function() {
+        const originalContent = this.innerHTML;
+        this.innerHTML = '<span class="material-symbols-outlined text-[18px] animate-spin">refresh</span><span>Running 10k Paths...</span>';
+        this.disabled = true;
+        this.classList.add('opacity-80');
+        setTimeout(() => {
+          this.innerHTML = '<span class="material-symbols-outlined text-[18px]">check_circle</span><span>Simulation Converged</span>';
+          setTimeout(() => {
+            this.innerHTML = originalContent;
+            this.disabled = false;
+            this.classList.remove('opacity-80');
+          }, 1800);
+        }, 1200);
+      });
+    }
+
+    // Apply Defensive Preset Interactive Feedback
+    const applyDefensiveBtn = document.getElementById('apply-defensive-btn');
+    if (applyDefensiveBtn) {
+      applyDefensiveBtn.addEventListener('click', function() {
+        const originalText = this.innerHTML;
+        this.innerHTML = '<span class="material-symbols-outlined text-[18px]">task_alt</span><span>Sandbox Configured: 25% Vault Protected</span>';
+        this.classList.add('bg-secondary', 'text-on-secondary');
+        setTimeout(() => {
+          this.innerHTML = originalText;
+        }, 2500);
+      });
+    }
+  })();
+</script></main></div></body></html>

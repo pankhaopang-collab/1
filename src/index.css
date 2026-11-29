@@ -1,0 +1,123 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-surface-container-low: #141b2b;
+  --color-secondary-fixed-dim: #4edea3;
+  --color-secondary: #4edea3;
+  --color-primary: #4cd7f6;
+  --color-surface-container-lowest: #070e1d;
+  --color-on-secondary-fixed-variant: #005236;
+  --color-on-secondary-fixed: #002113;
+  --color-inverse-primary: #00687a;
+  --color-on-primary-container: #00424f;
+  --color-on-primary: #003640;
+  --color-on-tertiary-container: #7e000f;
+  --color-surface-dim: #0c1322;
+  --color-secondary-container: #00a572;
+  --color-secondary-fixed: #6ffbbe;
+  --color-on-secondary-container: #00311f;
+  --color-on-background: #dce2f7;
+  --color-error-container: #93000a;
+  --color-surface-container-high: #232a3a;
+  --color-on-tertiary: #68000a;
+  --color-on-surface: #dce2f7;
+  --color-primary-container: #06b6d4;
+  --color-tertiary-fixed: #ffdad7;
+  --color-primary-fixed: #acedff;
+  --color-outline-variant: #3d494c;
+  --color-outline: #869397;
+  --color-on-tertiary-fixed-variant: #930013;
+  --color-surface-container: #191f2f;
+  --color-on-tertiary-fixed: #410004;
+  --color-tertiary-container: #ff817a;
+  --color-on-error-container: #ffdad6;
+  --color-surface-tint: #4cd7f6;
+  --color-error: #ffb4ab;
+  --color-inverse-surface: #dce2f7;
+  --color-surface: #0c1322;
+  --color-primary-fixed-dim: #4cd7f6;
+  --color-background: #0c1322;
+  --color-surface-bright: #323949;
+  --color-inverse-on-surface: #293040;
+  --color-surface-container-highest: #2e3545;
+  --color-on-primary-fixed: #001f26;
+  --color-on-primary-fixed-variant: #004e5c;
+  --color-on-surface-variant: #bcc9cd;
+  --color-tertiary-fixed-dim: #ffb3ad;
+  --color-on-error: #690005;
+  --color-on-secondary: #003824;
+  --color-surface-variant: #2e3545;
+  --color-tertiary: #ffb3ad;
+
+  --spacing-margin: 1.5rem;
+  --spacing-space-md: 0.75rem;
+  --spacing-space-sm: 0.5rem;
+  --spacing-gutter: 1rem;
+  --spacing-space-lg: 1rem;
+  --spacing-gutter-mobile: 0.5rem;
+  --spacing-space-xl: 1.5rem;
+  --spacing-space-xs: 0.25rem;
+  --spacing-margin-mobile: 0.75rem;
+
+  --font-display: "Plus Jakarta Sans", "Noto Sans Thai", system-ui, sans-serif;
+  --font-sans: "DM Sans", "Plus Jakarta Sans", "Noto Sans Thai", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: #0c1322;
+    color: #dce2f7;
+    font-family: var(--font-sans);
+    overscroll-behavior: none;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Custom sleek dark scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #070e1d;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #232a3a;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3d494c;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes news-marquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-news-marquee {
+  animation: news-marquee 70s linear infinite;
+}
+
+.news-ticker-viewport:hover .animate-news-marquee {
+  animation-play-state: paused;
+}
+

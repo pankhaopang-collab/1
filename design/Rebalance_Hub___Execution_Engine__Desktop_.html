@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "surface-container-low": "#141b2b", "secondary-fixed-dim": "#4edea3", "secondary": "#4edea3", "primary": "#4cd7f6", "surface-container-lowest": "#070e1d", "on-secondary-fixed-variant": "#005236", "on-secondary-fixed": "#002113", "inverse-primary": "#00687a", "on-primary-container": "#00424f", "on-primary": "#003640", "on-tertiary-container": "#7e000f", "surface-dim": "#0c1322", "secondary-container": "#00a572", "secondary-fixed": "#6ffbbe", "on-secondary-container": "#00311f", "on-background": "#dce2f7", "error-container": "#93000a", "surface-container-high": "#232a3a", "on-tertiary": "#68000a", "on-surface": "#dce2f7", "primary-container": "#06b6d4", "tertiary-fixed": "#ffdad7", "primary-fixed": "#acedff", "outline-variant": "#3d494c", "outline": "#869397", "on-tertiary-fixed-variant": "#930013", "surface-container": "#191f2f", "on-tertiary-fixed": "#410004", "tertiary-container": "#ff817a", "on-error-container": "#ffdad6", "surface-tint": "#4cd7f6", "error": "#ffb4ab", "inverse-surface": "#dce2f7", "surface": "#0c1322", "primary-fixed-dim": "#4cd7f6", "background": "#0c1322", "surface-bright": "#323949", "inverse-on-surface": "#293040", "surface-container-highest": "#2e3545", "on-primary-fixed": "#001f26", "on-primary-fixed-variant": "#004e5c", "on-surface-variant": "#bcc9cd", "tertiary-fixed-dim": "#ffb3ad", "on-error": "#690005", "on-secondary": "#003824", "surface-variant": "#2e3545", "tertiary": "#ffb3ad" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "margin": "1.5rem", "space-md": "0.75rem", "space-sm": "0.5rem", "gutter": "1rem", "space-lg": "1rem", "gutter-mobile": "0.5rem", "space-xl": "1.5rem", "space-xs": "0.25rem", "margin-mobile": "0.75rem" }, "fontFamily": { "headline-xl-mobile": ["Plus Jakarta Sans"], "body-sm": ["Inter"], "label-sm": ["Inter"], "headline-md": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "body-md": ["Inter"], "headline-xl": ["Plus Jakarta Sans"], "label-lg": ["Inter"], "headline-lg": ["Plus Jakarta Sans"], "label-md": ["Inter"], "body-lg": ["Inter"] }, "fontSize": { "headline-xl-mobile": ["30px", { "lineHeight": "36px", "letterSpacing": "-0.015em", "fontWeight": "700" }], "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }], "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "600" }], "headline-md": ["22px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "headline-sm": ["18px", { "lineHeight": "24px", "fontWeight": "600" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "headline-xl": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }], "headline-lg": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.015em", "fontWeight": "600" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }] } } } };</script></head><body class="bg-background font-body-md text-on-surface antialiased selection:bg-primary-container selection:text-on-primary-container min-h-screen"><aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-lowest z-50 flex flex-col justify-between py-space-lg shadow-[0_1px_8px_rgba(0,0,0,0.5)]"><div class="flex flex-col gap-space-lg"><div class="flex items-center gap-space-sm px-space-lg"><div class="w-8 h-8 rounded-lg bg-primary-container flex items-center justify-center text-on-primary-container"><span class="material-symbols-outlined text-[20px]">query_stats</span></div><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-primary tracking-tight font-bold">APEX QUANT</span><span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Institutional Desk</span></div></div><div class="px-space-lg"><div class="bg-surface-container-low rounded-lg p-space-sm flex flex-col gap-space-xs"><div class="flex items-center justify-between"><span class="font-label-sm text-label-sm text-outline uppercase">Paper Engine</span><span class="font-label-sm text-label-sm text-secondary bg-on-secondary-fixed-variant/40 px-space-xs py-0.5 rounded">ACTIVE</span></div><div class="font-headline-sm text-headline-sm text-on-surface font-semibold tabular-nums">$125,000.00 <span class="font-label-sm text-label-sm text-on-surface-variant font-normal">USD</span></div></div></div><nav class="flex flex-col gap-1 px-space-md" data-active-classes="bg-surface-container-high text-primary font-semibold"><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="overview-dashboard" href="#"><span class="material-symbols-outlined text-[18px]">space_dashboard</span><span>Overview / Dashboard</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="portfolio-holdings" href="#"><span class="material-symbols-outlined text-[18px]">pie_chart</span><span>Portfolio &amp; Holdings</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="rebalance-hub" href="#"><span class="material-symbols-outlined text-[18px]">balance</span><span>Rebalance Hub</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="stress-test-quant" href="#"><span class="material-symbols-outlined text-[18px]">biotech</span><span>Stress Test &amp; Quant</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="markets-charts" href="#"><span class="material-symbols-outlined text-[18px]">candlestick_chart</span><span>Markets &amp; Charts</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="api-settings" href="#"><span class="material-symbols-outlined text-[18px]">terminal</span><span>API &amp; Settings</span></a></nav></div><div class="px-space-md flex flex-col gap-space-sm"><div class="bg-surface-container-low rounded-lg p-space-sm flex items-center justify-between"><div class="flex items-center gap-space-xs"><span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span><span class="font-label-sm text-label-sm text-on-surface-variant">Gateway: CME FIX 4.4</span></div><span class="font-label-sm text-label-sm text-secondary tabular-nums">12ms</span></div></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface-container-low/90 backdrop-blur-xl z-40 flex items-center justify-between px-space-lg shadow-[0_1px_8px_rgba(0,0,0,0.3)]"><div class="flex items-center gap-space-md overflow-hidden"><div class="flex items-center gap-space-xs font-label-sm text-label-sm text-outline uppercase tracking-wider shrink-0"><span class="material-symbols-outlined text-[16px] text-primary">monitoring</span><span>Live Feed</span></div><div class="flex items-center gap-space-lg text-body-sm font-body-sm whitespace-nowrap overflow-x-auto py-1"><div class="flex items-center gap-space-xs"><span class="font-label-md text-label-md font-semibold text-on-surface">BTC/USD</span><span class="tabular-nums text-on-surface">67,420.50</span><span class="font-label-sm text-label-sm text-secondary bg-on-secondary-fixed-variant/30 px-space-xs rounded">+2.45%</span></div><div class="flex items-center gap-space-xs"><span class="font-label-md text-label-md font-semibold text-on-surface">ETH/USD</span><span class="tabular-nums text-on-surface">3,540.10</span><span class="font-label-sm text-label-sm text-secondary bg-on-secondary-fixed-variant/30 px-space-xs rounded">+1.82%</span></div><div class="flex items-center gap-space-xs"><span class="font-label-md text-label-md font-semibold text-on-surface">SOL/USD</span><span class="tabular-nums text-on-surface">178.65</span><span class="font-label-sm text-label-sm text-error bg-error-container/30 px-space-xs rounded">-0.78%</span></div><div class="flex items-center gap-space-xs"><span class="font-label-md text-label-md font-semibold text-on-surface">NDX QQQ</span><span class="tabular-nums text-on-surface">482.15</span><span class="font-label-sm text-label-sm text-secondary bg-on-secondary-fixed-variant/30 px-space-xs rounded">+0.42%</span></div><div class="flex items-center gap-space-xs"><span class="font-label-md text-label-md font-semibold text-on-surface">US 10Y</span><span class="tabular-nums text-on-surface">4.28%</span><span class="font-label-sm text-label-sm text-error bg-error-container/30 px-space-xs rounded">-0.03%</span></div></div></div><div class="flex items-center gap-space-md shrink-0"><button aria-label="Notifications" class="relative p-space-xs text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high rounded-lg transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-1 right-1 w-2 h-2 rounded-full bg-primary"></span></button><div class="h-6 w-px bg-outline-variant/40"></div><div class="flex items-center gap-space-sm pl-space-xs"><div class="flex flex-col text-right"><span class="font-label-md text-label-md text-on-surface font-semibold">V. Thorne</span><span class="font-label-sm text-label-sm text-outline">Chief Risk Officer</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="relative pt-16 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<!-- Top Command Ribbon / Overview Bar -->
+<div class="px-space-xl pt-space-lg pb-space-md flex flex-col gap-space-md bg-surface-container-lowest/80 backdrop-blur-md">
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-sm flex-wrap">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-bold px-space-xs py-0.5 rounded bg-primary/10">Engine ID: REB-8809-SOR</span>
+<span class="inline-flex items-center gap-1.5 px-space-sm py-0.5 rounded-full bg-secondary-container/20 text-secondary font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse"></span>
+            DYNAMIC DRIFT ENGINE: ACTIVE (±7.5%)
+          </span>
+<span class="font-label-sm text-label-sm text-outline tabular-nums">Sync: 4s ago via CME FIX</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface font-bold tracking-tight">Rebalance Hub &amp; Execution Strategy Engine</h1>
+</div>
+<!-- Quick Action Utilities -->
+<div class="flex items-center gap-space-sm self-start lg:self-center">
+<button class="group flex items-center gap-space-xs px-space-md py-space-sm rounded-lg bg-primary text-on-primary font-label-md text-label-md font-semibold hover:bg-primary-fixed-dim transition-all active:scale-95 shadow-md" id="btn-quick-sweep" type="button">
+<span class="material-symbols-outlined text-[18px]">bolt</span>
+<span>Execute Auto-Sweep</span>
+</button>
+<button class="flex items-center gap-space-xs px-space-md py-space-sm rounded-lg bg-surface-container-high text-on-surface font-label-md text-label-md hover:bg-surface-bright transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">sim_card_download</span>
+<span>Generate Tax &amp; Audit PDF</span>
+</button>
+</div>
+</div>
+<!-- Key Performance Metrics Ribbon -->
+<div class="grid grid-cols-2 md:grid-cols-4 gap-space-md pt-space-xs">
+<div class="bg-surface-container-low rounded-xl p-space-md flex flex-col gap-1 shadow-sm relative overflow-hidden">
+<div class="absolute -right-4 -bottom-4 w-16 h-16 rounded-full bg-primary/5 pointer-events-none"></div>
+<div class="flex items-center justify-between text-outline font-label-sm text-label-sm uppercase">
+<span>Total Vol Rebalanced</span>
+<span class="material-symbols-outlined text-[16px] text-primary">data_saver_on</span>
+</div>
+<div class="font-headline-md text-headline-md text-on-surface font-bold tabular-nums">$42,850.00 <span class="text-label-sm text-outline font-normal">MTD</span></div>
+<div class="flex items-center gap-1 font-label-sm text-label-sm text-secondary">
+<span class="material-symbols-outlined text-[14px]">trending_up</span>
+<span>+14.2% vs prior 30D window</span>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-xl p-space-md flex flex-col gap-1 shadow-sm relative overflow-hidden">
+<div class="flex items-center justify-between text-outline font-label-sm text-label-sm uppercase">
+<span>Avg Execution Speed</span>
+<span class="material-symbols-outlined text-[16px] text-secondary">speed</span>
+</div>
+<div class="font-headline-md text-headline-md text-on-surface font-bold tabular-nums">~2.4s <span class="text-label-sm text-outline font-normal">Instant / 120m TWAP</span></div>
+<div class="flex items-center gap-1 font-label-sm text-label-sm text-outline">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+<span>Zero rejected fills recorded</span>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-xl p-space-md flex flex-col gap-1 shadow-sm relative overflow-hidden">
+<div class="flex items-center justify-between text-outline font-label-sm text-label-sm uppercase">
+<span>Historical Slippage</span>
+<span class="material-symbols-outlined text-[16px] text-secondary">currency_exchange</span>
+</div>
+<div class="font-headline-md text-headline-md text-secondary font-bold tabular-nums">-0.04% <span class="text-label-sm text-outline font-normal">(Saved $248 USD)</span></div>
+<div class="flex items-center gap-1 font-label-sm text-label-sm text-secondary">
+<span>Protected via Flashbots MEV-Relay</span>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-xl p-space-md flex flex-col gap-1 shadow-sm relative overflow-hidden">
+<div class="flex items-center justify-between text-outline font-label-sm text-label-sm uppercase">
+<span>Tax Loss Harvested</span>
+<span class="material-symbols-outlined text-[16px] text-primary">savings</span>
+</div>
+<div class="font-headline-md text-headline-md text-on-surface font-bold tabular-nums">$1,432.50 <span class="text-label-sm text-outline font-normal">CY2025</span></div>
+<div class="flex items-center gap-1 font-label-sm text-label-sm text-primary">
+<span class="material-symbols-outlined text-[14px]">verified</span>
+<span>HIFO Auto-Allocation matched</span>
+</div>
+</div>
+</div>
+<!-- Navigation Sub-Tabs -->
+<div class="flex items-center gap-space-sm overflow-x-auto pt-space-xs scrollbar-none">
+<button class="px-space-md py-space-xs rounded-lg bg-surface-container-high text-primary font-label-md text-label-md font-semibold flex items-center gap-space-xs shrink-0 shadow-sm" type="button">
+<span class="material-symbols-outlined text-[16px]">tune</span>
+<span>Active Drift Monitor &amp; Execution</span>
+</button>
+<button class="px-space-md py-space-xs rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high font-label-md text-label-md shrink-0 transition-colors flex items-center gap-space-xs" type="button">
+<span class="material-symbols-outlined text-[16px]">linear_scale</span>
+<span>Dynamic Band Configuration</span>
+</button>
+<button class="px-space-md py-space-xs rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high font-label-md text-label-md shrink-0 transition-colors flex items-center gap-space-xs" type="button">
+<span class="material-symbols-outlined text-[16px]">receipt_long</span>
+<span>Execution History &amp; Audit Trail</span>
+</button>
+<div class="ml-auto flex items-center gap-space-xs shrink-0 font-label-sm text-label-sm text-outline">
+<span>Target Model:</span>
+<span class="text-on-surface font-semibold bg-surface-container-high px-space-xs py-0.5 rounded">All-Weather Alpha V4</span>
+</div>
+</div>
+</div>
+<!-- Main Workstation Layout (60% / 40% Split) -->
+<div class="px-space-xl py-space-lg grid grid-cols-1 xl:grid-cols-12 gap-space-lg items-start">
+<!-- LEFT PANE: 60% (xl:col-span-7) -->
+<div class="xl:col-span-7 flex flex-col gap-space-lg min-w-0">
+<!-- Drift Visualizer Card -->
+<section class="bg-surface-container-low/90 rounded-xl p-space-lg backdrop-blur-md shadow-md flex flex-col gap-space-md">
+<div class="flex items-center justify-between flex-wrap gap-space-sm">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-primary">ssid_chart</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Active Drift &amp; Tolerance Band Visualizer</h2>
+</div>
+<span class="font-body-sm text-body-sm text-outline">Real-time portfolio deviation from target allocation model (±7.5% boundary limit)</span>
+</div>
+<div class="flex items-center gap-space-xs font-label-sm text-label-sm">
+<span class="flex items-center gap-1 text-error"><span class="w-2 h-2 rounded-full bg-error"></span> Breach</span>
+<span class="flex items-center gap-1 text-secondary ml-space-xs"><span class="w-2 h-2 rounded-full bg-secondary"></span> Rebalance Need</span>
+<span class="flex items-center gap-1 text-outline ml-space-xs"><span class="w-2 h-2 rounded-full bg-outline"></span> In Tolerance</span>
+</div>
+</div>
+<!-- Macro Gauge Visualizer Strip -->
+<div class="bg-surface-container-lowest/80 rounded-lg p-space-md flex flex-col gap-space-sm">
+<div class="flex items-center justify-between text-label-sm font-label-sm text-outline uppercase tracking-wider">
+<span>Portfolio Drift Variance</span>
+<span class="text-error font-semibold tabular-nums">Aggregate Deviation: +3.82% σ</span>
+</div>
+<!-- Composite Drift Meter -->
+<div class="relative w-full h-3 rounded-full bg-surface-container-highest overflow-hidden flex">
+<div class="h-full bg-error rounded-l-full transition-all" style="width: 26.0%;" title="NVDA: 26%"></div>
+<div class="h-full bg-secondary-container transition-all" style="width: 21.5%;" title="BTC: 21.5%"></div>
+<div class="h-full bg-primary transition-all" style="width: 18.2%;" title="SPY: 18.2%"></div>
+<div class="h-full bg-surface-bright transition-all" style="width: 14.0%;" title="Cash Vault: 14.0%"></div>
+<div class="h-full bg-error-container transition-all" style="width: 3.9%;" title="ETH: 3.9%"></div>
+<div class="h-full bg-secondary-fixed transition-all" style="width: 6.9%;" title="SOL: 6.9%"></div>
+<div class="h-full bg-surface-variant flex-1" title="Other Assets: 9.5%"></div>
+</div>
+<div class="flex items-center justify-between text-body-sm font-body-sm text-on-surface-variant">
+<span>Total Tracked Holdings: 12 Equities &amp; Cryptos</span>
+<span class="text-error font-semibold">1 Asset Breached Tolerance (+6.0%)</span>
+</div>
+</div>
+<!-- Detailed Per-Asset Linear Drift Trackers -->
+<div class="flex flex-col gap-space-sm">
+<!-- Asset 1: NVDA (BREACH) -->
+<div class="bg-surface-container/60 hover:bg-surface-container rounded-lg p-space-sm flex flex-col gap-space-xs transition-colors">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-7 h-7 rounded bg-error-container/30 text-error flex items-center justify-center font-bold text-label-sm">NVDA</span>
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-md text-label-md text-on-surface font-semibold">NVIDIA Corp.</span>
+<span class="px-space-xs py-0.2 rounded bg-error-container text-on-error-container font-label-sm text-label-sm font-bold">BREACH TRIGGERED</span>
+</div>
+<span class="font-body-sm text-body-sm text-outline">Target: 20.00% · Cap $32,500.00</span>
+</div>
+</div>
+<div class="text-right">
+<div class="font-headline-sm text-headline-sm text-error font-bold tabular-nums">26.00%</div>
+<div class="font-label-sm text-label-sm text-error font-semibold tabular-nums">+6.00% Drift (Sell $6,662.50)</div>
+</div>
+</div>
+<!-- Tolerance Visual Bar -->
+<div class="relative w-full h-2 rounded bg-surface-container-highest overflow-hidden">
+<!-- Target marker line at 20% -->
+<div class="absolute left-[50%] top-0 bottom-0 w-0.5 bg-outline z-10" title="Target Center"></div>
+<!-- Safe band ±7.5% represented graphically -->
+<div class="absolute left-[35%] right-[35%] top-0 bottom-0 bg-surface-bright/40"></div>
+<!-- Actual value bar -->
+<div class="h-full bg-error rounded transition-all duration-500" style="width: 78%;"></div>
+</div>
+<div class="flex justify-between items-center text-label-sm font-label-sm text-outline">
+<span>Tolerance Floor: 12.5%</span>
+<span class="text-primary">Target: 20.0%</span>
+<span>Tolerance Ceiling: 27.5% (At 26.0% Soft Cap)</span>
+</div>
+</div>
+<!-- Asset 2: ETH (ACCUMULATION NEEDED) -->
+<div class="bg-surface-container/60 hover:bg-surface-container rounded-lg p-space-sm flex flex-col gap-space-xs transition-colors">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-7 h-7 rounded bg-secondary-container/20 text-secondary flex items-center justify-center font-bold text-label-sm">ETH</span>
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Ethereum Core</span>
+<span class="px-space-xs py-0.2 rounded bg-secondary-container/30 text-secondary font-label-sm text-label-sm font-bold">ACCUMULATION NEEDED</span>
+</div>
+<span class="font-body-sm text-body-sm text-outline">Target: 7.00% · Cap $8,750.00</span>
+</div>
+</div>
+<div class="text-right">
+<div class="font-headline-sm text-headline-sm text-secondary font-bold tabular-nums">3.90%</div>
+<div class="font-label-sm text-label-sm text-secondary font-semibold tabular-nums">-3.10% Deficit (Buy $3,875.00)</div>
+</div>
+</div>
+<div class="relative w-full h-2 rounded bg-surface-container-highest overflow-hidden">
+<div class="h-full bg-secondary rounded transition-all duration-500" style="width: 32%;"></div>
+</div>
+<div class="flex justify-between items-center text-label-sm font-label-sm text-outline">
+<span>Tolerance Floor: 0.0%</span>
+<span class="text-primary">Target: 7.0%</span>
+<span>Tolerance Ceiling: 14.5%</span>
+</div>
+</div>
+<!-- Asset 3: SOL (POSITIVE DRIFT) -->
+<div class="bg-surface-container/60 hover:bg-surface-container rounded-lg p-space-sm flex flex-col gap-space-xs transition-colors">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-7 h-7 rounded bg-surface-container-high text-on-surface flex items-center justify-center font-bold text-label-sm">SOL</span>
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Solana Ledger</span>
+<span class="px-space-xs py-0.2 rounded bg-surface-container-highest text-on-surface-variant font-label-sm text-label-sm">MONITORING</span>
+</div>
+<span class="font-body-sm text-body-sm text-outline">Target: 5.00% · Cap $6,250.00</span>
+</div>
+</div>
+<div class="text-right">
+<div class="font-headline-sm text-headline-sm text-on-surface font-bold tabular-nums">6.90%</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant font-medium tabular-nums">+1.90% Drift (Near threshold)</div>
+</div>
+</div>
+<div class="relative w-full h-2 rounded bg-surface-container-highest overflow-hidden">
+<div class="h-full bg-primary-container rounded transition-all duration-500" style="width: 58%;"></div>
+</div>
+<div class="flex justify-between items-center text-label-sm font-label-sm text-outline">
+<span>Floor: 0.0%</span>
+<span class="text-primary">Target: 5.0%</span>
+<span>Ceiling: 12.5%</span>
+</div>
+</div>
+<!-- Asset 4: SPY & BTC In Optimal Range Collapsed Group -->
+<div class="bg-surface-container-lowest/50 rounded-lg p-space-sm flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[18px] text-secondary">check_circle</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-semibold">SPY, BTC, Cash Vault (9 Assets)</span>
+<span class="font-body-sm text-body-sm text-outline">All metrics within ±1.2% of equilibrium band targets</span>
+</div>
+</div>
+<button class="text-primary hover:text-on-surface font-label-sm text-label-sm flex items-center gap-0.5" type="button">
+<span>View All 12</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Strategy Rule Matrix & Execution Paths -->
+<section class="bg-surface-container-low/90 rounded-xl p-space-lg backdrop-blur-md shadow-md flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-primary">alt_route</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Strategy Execution Paths &amp; Rules</h2>
+</div>
+<span class="font-label-sm text-label-sm text-outline">Engine Mode: Dynamic Band Arbitrage</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<!-- Option A: One-Click Instant SOR -->
+<div class="bg-surface-container hover:bg-surface-container-high rounded-xl p-space-md flex flex-col justify-between gap-space-md cursor-pointer transition-all shadow-sm">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="px-space-xs py-0.5 rounded bg-primary text-on-primary font-label-sm text-label-sm font-bold">RECOMMENDED</span>
+<span class="material-symbols-outlined text-[18px] text-primary">offline_bolt</span>
+</div>
+<h3 class="font-label-lg text-label-lg text-on-surface font-bold pt-1">One-Click Instant SOR</h3>
+<p class="font-body-sm text-body-sm text-outline">Simultaneous multi-venue smart-routed sweep. Zero execution latency, private mempool protected.</p>
+</div>
+<div class="flex flex-col gap-space-xs pt-space-xs">
+<div class="flex justify-between text-body-sm font-body-sm text-on-surface-variant">
+<span>Est. Duration:</span>
+<span class="text-on-surface font-semibold">2.4 seconds</span>
+</div>
+<div class="flex justify-between text-body-sm font-body-sm text-on-surface-variant">
+<span>Slippage Risk:</span>
+<span class="text-secondary font-semibold">&lt; 0.02%</span>
+</div>
+<button class="mt-space-xs w-full py-space-xs rounded bg-primary-container text-on-primary-container font-label-md text-label-md font-semibold hover:bg-primary transition-colors text-center" type="button">
+                Select Path
+              </button>
+</div>
+</div>
+<!-- Option B: TWAP 4-Rounds Algorithm -->
+<div class="bg-surface-container/70 hover:bg-surface-container-high rounded-xl p-space-md flex flex-col justify-between gap-space-md cursor-pointer transition-all shadow-sm">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-highest text-on-surface-variant font-label-sm text-label-sm">LOW IMPACT</span>
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">hourglass_top</span>
+</div>
+<h3 class="font-label-lg text-label-lg text-on-surface font-bold pt-1">TWAP 4-Rounds Algo</h3>
+<p class="font-body-sm text-body-sm text-outline">Spreads rebalance orders into 4 equal slices across 120 minutes to eliminate institutional footprint.</p>
+</div>
+<div class="flex flex-col gap-space-xs pt-space-xs">
+<div class="flex justify-between text-body-sm font-body-sm text-on-surface-variant">
+<span>Est. Duration:</span>
+<span class="text-on-surface font-semibold">120 minutes</span>
+</div>
+<div class="flex justify-between text-body-sm font-body-sm text-on-surface-variant">
+<span>Slippage Risk:</span>
+<span class="text-on-surface font-semibold">0.05% - 0.10%</span>
+</div>
+<button class="mt-space-xs w-full py-space-xs rounded bg-surface-container-highest text-on-surface font-label-md text-label-md hover:bg-surface-bright transition-colors text-center" type="button">
+                Select Path
+              </button>
+</div>
+</div>
+<!-- Option C: Widen Band to ±10% Pause Mode -->
+<div class="bg-surface-container/70 hover:bg-surface-container-high rounded-xl p-space-md flex flex-col justify-between gap-space-md cursor-pointer transition-all shadow-sm">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-highest text-on-surface-variant font-label-sm text-label-sm">DEFENSIVE</span>
+<span class="material-symbols-outlined text-[18px] text-tertiary">pause_circle</span>
+</div>
+<h3 class="font-label-lg text-label-lg text-on-surface font-bold pt-1">Widen Band ±10% Pause</h3>
+<p class="font-body-sm text-body-sm text-outline">Postpones execution for 4 hours. Allows NVDA rally momentum to run without triggering capital gains.</p>
+</div>
+<div class="flex flex-col gap-space-xs pt-space-xs">
+<div class="flex justify-between text-body-sm font-body-sm text-on-surface-variant">
+<span>Timer Lock:</span>
+<span class="text-on-surface font-semibold">03h:59m rem.</span>
+</div>
+<div class="flex justify-between text-body-sm font-body-sm text-on-surface-variant">
+<span>Tax Saved:</span>
+<span class="text-secondary font-semibold">$340 USD est.</span>
+</div>
+<button class="mt-space-xs w-full py-space-xs rounded bg-surface-container-highest text-on-surface font-label-md text-label-md hover:bg-surface-bright transition-colors text-center" type="button">
+                Activate Pause
+              </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Recent Audit & Execution Log Table -->
+<section class="bg-surface-container-low/90 rounded-xl p-space-lg backdrop-blur-md shadow-md flex flex-col gap-space-md">
+<div class="flex items-center justify-between flex-wrap gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-primary">policy</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Institutional Audit Trail &amp; Execution Log</h2>
+</div>
+<div class="flex items-center gap-space-xs">
+<button class="p-space-xs bg-surface-container-high hover:bg-surface-bright rounded text-on-surface transition-colors" title="Filter Records" type="button">
+<span class="material-symbols-outlined text-[16px]">filter_list</span>
+</button>
+<button class="p-space-xs bg-surface-container-high hover:bg-surface-bright rounded text-on-surface transition-colors" title="Export CSV" type="button">
+<span class="material-symbols-outlined text-[16px]">download</span>
+</button>
+</div>
+</div>
+<!-- Dense Tabular Data -->
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-lowest text-outline font-label-sm text-label-sm uppercase tracking-wider">
+<th class="py-space-sm px-space-md">Timestamp</th>
+<th class="py-space-sm px-space-sm">Type</th>
+<th class="py-space-sm px-space-sm">Assets Affected</th>
+<th class="py-space-sm px-space-sm text-right">Net Volume</th>
+<th class="py-space-sm px-space-sm text-right">Slippage</th>
+<th class="py-space-sm px-space-sm">Audit Hash (SHA-256)</th>
+<th class="py-space-sm px-space-sm">Status</th>
+<th class="py-space-sm px-space-md text-right">Certificate</th>
+</tr>
+</thead>
+<tbody class="divide-y-0 text-body-sm font-body-sm">
+<tr class="hover:bg-surface-container-high/50 transition-colors">
+<td class="py-space-sm px-space-md font-label-sm text-label-sm text-on-surface tabular-nums">2025-05-14 09:30:14</td>
+<td class="py-space-sm px-space-sm"><span class="px-space-xs py-0.5 rounded bg-primary/10 text-primary font-label-sm text-label-sm font-semibold">SOR Sweep</span></td>
+<td class="py-space-sm px-space-sm font-medium text-on-surface">NVDA, ETH, SOL</td>
+<td class="py-space-sm px-space-sm text-right text-on-surface font-semibold tabular-nums">$14,250.00</td>
+<td class="py-space-sm px-space-sm text-right text-secondary tabular-nums">-0.02%</td>
+<td class="py-space-sm px-space-sm font-mono text-[11px] text-outline">0x8f2a...c391</td>
+<td class="py-space-sm px-space-sm"><span class="text-secondary flex items-center gap-1 font-label-sm text-label-sm"><span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> Settled</span></td>
+<td class="py-space-sm px-space-md text-right"><button class="text-primary hover:text-on-surface" title="Download PDF" type="button"><span class="material-symbols-outlined text-[16px]">picture_as_pdf</span></button></td>
+</tr>
+<tr class="hover:bg-surface-container-high/50 transition-colors bg-surface-container/20">
+<td class="py-space-sm px-space-md font-label-sm text-label-sm text-on-surface tabular-nums">2025-05-12 16:00:02</td>
+<td class="py-space-sm px-space-sm"><span class="px-space-xs py-0.5 rounded bg-surface-container-highest text-on-surface-variant font-label-sm text-label-sm">TWAP 4R</span></td>
+<td class="py-space-sm px-space-sm font-medium text-on-surface">BTC, SPY, CASH</td>
+<td class="py-space-sm px-space-sm text-right text-on-surface font-semibold tabular-nums">$21,800.00</td>
+<td class="py-space-sm px-space-sm text-right text-secondary tabular-nums">-0.05%</td>
+<td class="py-space-sm px-space-sm font-mono text-[11px] text-outline">0x44b1...e904</td>
+<td class="py-space-sm px-space-sm"><span class="text-secondary flex items-center gap-1 font-label-sm text-label-sm"><span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> Settled</span></td>
+<td class="py-space-sm px-space-md text-right"><button class="text-primary hover:text-on-surface" title="Download PDF" type="button"><span class="material-symbols-outlined text-[16px]">picture_as_pdf</span></button></td>
+</tr>
+<tr class="hover:bg-surface-container-high/50 transition-colors">
+<td class="py-space-sm px-space-md font-label-sm text-label-sm text-on-surface tabular-nums">2025-05-09 11:15:48</td>
+<td class="py-space-sm px-space-sm"><span class="px-space-xs py-0.5 rounded bg-primary/10 text-primary font-label-sm text-label-sm font-semibold">Tax Harvest</span></td>
+<td class="py-space-sm px-space-sm font-medium text-on-surface">QQQ, MSFT</td>
+<td class="py-space-sm px-space-sm text-right text-on-surface font-semibold tabular-nums">$6,800.00</td>
+<td class="py-space-sm px-space-sm text-right text-secondary tabular-nums">-0.01%</td>
+<td class="py-space-sm px-space-sm font-mono text-[11px] text-outline">0x7d92...11af</td>
+<td class="py-space-sm px-space-sm"><span class="text-secondary flex items-center gap-1 font-label-sm text-label-sm"><span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> Settled</span></td>
+<td class="py-space-sm px-space-md text-right"><button class="text-primary hover:text-on-surface" title="Download PDF" type="button"><span class="material-symbols-outlined text-[16px]">picture_as_pdf</span></button></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="flex items-center justify-between text-body-sm font-body-sm text-outline pt-space-xs">
+<span>Showing latest 3 of 48 institutional audit logs</span>
+<button class="text-primary hover:underline font-label-sm text-label-sm" type="button">View Full Compliance Ledger</button>
+</div>
+</section>
+</div>
+<!-- RIGHT PANE: 40% (xl:col-span-5) -->
+<div class="xl:col-span-5 flex flex-col gap-space-lg min-w-0">
+<!-- Instant Rebalance Sweep Card -->
+<section class="bg-surface-container-low/90 rounded-xl p-space-lg backdrop-blur-md shadow-md flex flex-col gap-space-md relative overflow-hidden">
+<div class="absolute -right-12 -top-12 w-32 h-32 rounded-full bg-primary/10 pointer-events-none"></div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[20px] text-primary">flash_on</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Instant Rebalance Sweep</h2>
+</div>
+<span class="px-space-xs py-0.5 rounded bg-primary-container text-on-primary-container font-label-sm text-label-sm font-bold">READY TO ROUTE</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          Orders will be dispatched concurrently through <span class="text-on-surface font-semibold">Flashbots MEV-Protect Private Mempool</span> to avoid front-running and sandwich slippage.
+        </p>
+<!-- Order Breakdown Ticket -->
+<div class="bg-surface-container-lowest/90 rounded-lg p-space-md flex flex-col gap-space-sm">
+<div class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Synthesized Order Breakdown</div>
+<!-- Sell Side -->
+<div class="flex items-center justify-between py-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="w-5 h-5 rounded bg-error-container/30 text-error flex items-center justify-center font-bold text-[10px]">SELL</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">NVDA (NVIDIA Corp)</span>
+</div>
+<div class="text-right">
+<div class="font-label-md text-label-md text-error font-bold tabular-nums">-$6,662.50</div>
+<div class="font-label-sm text-label-sm text-outline">5.12 shares @ $1,301.27</div>
+</div>
+</div>
+<!-- Buy Side 1 -->
+<div class="flex items-center justify-between py-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="w-5 h-5 rounded bg-secondary-container/30 text-secondary flex items-center justify-center font-bold text-[10px]">BUY</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">ETH (Ethereum Core)</span>
+</div>
+<div class="text-right">
+<div class="font-label-md text-label-md text-secondary font-bold tabular-nums">+$3,875.00</div>
+<div class="font-label-sm text-label-sm text-outline">1.094 ETH @ $3,540.10</div>
+</div>
+</div>
+<!-- Buy Side 2 (Cash Vault Deposit) -->
+<div class="flex items-center justify-between py-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="w-5 h-5 rounded bg-primary/20 text-primary flex items-center justify-center font-bold text-[10px]">CASH</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">USD Yield Reserve Vault</span>
+</div>
+<div class="text-right">
+<div class="font-label-md text-label-md text-primary font-bold tabular-nums">+$2,787.50</div>
+<div class="font-label-sm text-label-sm text-outline">Yield sweep 5.2% APY</div>
+</div>
+</div>
+<div class="pt-space-xs flex justify-between items-center font-label-sm text-label-sm text-outline">
+<span>Net Portfolio Delta:</span>
+<span class="text-on-surface font-semibold tabular-nums">$0.00 (Self-Funding Sweep)</span>
+</div>
+</div>
+<!-- Route Routing Details -->
+<div class="flex flex-col gap-space-xs text-body-sm font-body-sm bg-surface-container-high/40 p-space-sm rounded-lg">
+<div class="flex justify-between">
+<span class="text-outline">Execution Route:</span>
+<span class="text-on-surface font-mono text-[11px]">CME FIX 4.4 → 0x Private RPC</span>
+</div>
+<div class="flex justify-between">
+<span class="text-outline">Gas &amp; Comm. Est:</span>
+<span class="text-secondary font-semibold tabular-nums">$4.18 USD (Rebate applied)</span>
+</div>
+</div>
+<button class="w-full py-space-md rounded-xl bg-primary text-on-primary font-label-lg text-label-lg font-bold hover:bg-primary-fixed-dim transition-all active:scale-98 shadow-lg flex items-center justify-center gap-space-sm" id="btn-fire-rebalance" type="button">
+<span class="material-symbols-outlined text-[20px]">send_time_extension</span>
+<span>Commit Instant Rebalance Sweep</span>
+</button>
+</section>
+<!-- Rebalance Strategy Settings Form -->
+<section class="bg-surface-container-low/90 rounded-xl p-space-lg backdrop-blur-md shadow-md flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-primary">settings_suggest</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Strategy Engine Parameters</h2>
+</div>
+<span class="font-label-sm text-label-sm text-outline">v2.4 Institutional</span>
+</div>
+<div class="flex flex-col gap-space-md">
+<!-- Parameter 1: Drift Threshold Slider -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex justify-between items-center">
+<label class="font-label-md text-label-md text-on-surface font-semibold" for="drift-slider">Drift Threshold Sensitivity</label>
+<span class="font-label-sm text-label-sm text-primary font-bold px-space-xs py-0.5 rounded bg-primary/10" id="drift-val-display">±7.5% Band</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="font-label-sm text-label-sm text-outline">±2.5%</span>
+<input class="w-full accent-primary bg-surface-container-highest h-1.5 rounded-lg cursor-pointer" id="drift-slider" max="15.0" min="2.5" step="2.5" type="range" value="7.5"/>
+<span class="font-label-sm text-label-sm text-outline">±15.0%</span>
+</div>
+<div class="grid grid-cols-3 gap-space-xs pt-1">
+<button class="drift-preset-btn py-1 px-2 rounded bg-surface-container font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors text-center" data-val="5.0" type="button">±5.0% (Tight)</button>
+<button class="drift-preset-btn py-1 px-2 rounded bg-primary-container text-on-primary-container font-label-sm text-label-sm font-bold text-center" data-val="7.5" type="button">±7.5% (Optimal)</button>
+<button class="drift-preset-btn py-1 px-2 rounded bg-surface-container font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors text-center" data-val="10.0" type="button">±10.0% (Wide)</button>
+</div>
+</div>
+<!-- Parameter 2: Minimum Trade Threshold Input -->
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-md text-label-md text-on-surface font-semibold">Minimum Trade Threshold (Dust Filter)</label>
+<div class="flex items-center bg-surface-container-lowest rounded-lg px-space-md py-space-sm">
+<span class="font-body-md text-body-md text-outline mr-space-xs">$</span>
+<input class="bg-transparent text-on-surface font-label-md text-label-md w-full focus:outline-none tabular-nums" placeholder="500" type="number" value="500"/>
+<span class="font-label-sm text-label-sm text-outline uppercase">USD</span>
+</div>
+<span class="font-body-sm text-body-sm text-outline">Positions with imbalances below $500 are deferred to limit gas overhead.</span>
+</div>
+<!-- Parameter 3: Cash Sweep Yield Target -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex justify-between items-center">
+<label class="font-label-md text-label-md text-on-surface font-semibold">Cash Sweep Auto-Yield Target</label>
+<span class="font-label-sm text-label-sm text-secondary font-bold">5.20% APY Vault</span>
+</div>
+<div class="bg-surface-container-lowest rounded-lg p-space-sm flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-secondary">account_balance</span>
+<span class="font-body-sm text-body-sm text-on-surface">Daily Compound Treasury Vault</span>
+</div>
+<input checked="" class="w-4 h-4 accent-primary rounded cursor-pointer" type="checkbox"/>
+</div>
+</div>
+<!-- Parameter 4: Emergency Pause Circuit Breaker -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex justify-between items-center">
+<label class="font-label-md text-label-md text-on-surface font-semibold">Emergency Volatility Circuit Breaker</label>
+<span class="px-space-xs py-0.5 rounded bg-error-container/30 text-error font-label-sm text-label-sm font-bold">TRIGGER: VIX &gt; 40</span>
+</div>
+<div class="bg-surface-container-lowest rounded-lg p-space-sm flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-tertiary">warning</span>
+<span class="font-body-sm text-body-sm text-on-surface">Pause rebalances if market-wide volatility spikes</span>
+</div>
+<input checked="" class="w-4 h-4 accent-tertiary rounded cursor-pointer" type="checkbox"/>
+</div>
+</div>
+<!-- Save / Simulate Buttons -->
+<div class="flex flex-col gap-space-xs pt-space-xs">
+<button class="w-full py-space-sm rounded-lg bg-surface-container-high hover:bg-surface-bright text-primary font-label-md text-label-md font-semibold transition-colors flex items-center justify-center gap-space-xs" id="btn-save-params" type="button">
+<span class="material-symbols-outlined text-[18px]">save</span>
+<span>Save Strategy Parameters</span>
+</button>
+<button class="w-full py-space-sm rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-colors flex items-center justify-center gap-space-xs" type="button">
+<span class="material-symbols-outlined text-[18px]">science</span>
+<span>Simulate Execution in Sandbox</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Institutional Desk Context / Verification Card -->
+<section class="bg-surface-container-low/70 rounded-xl p-space-md backdrop-blur-md flex items-center gap-space-md shadow-sm">
+<div class="w-10 h-10 rounded-lg bg-primary/10 text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">verified_user</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Chief Risk Officer Authorization Active</span>
+<span class="font-body-sm text-body-sm text-outline">Session signed by V. Thorne. Daily volume cap: $250,000.00 USD remaining.</span>
+</div>
+</section>
+</div>
+</div>
+<!-- Micro-interaction Script for Workstation Feedbacks -->
+<script>
+    (function initRebalanceHub() {
+      const slider = document.getElementById('drift-slider');
+      const display = document.getElementById('drift-val-display');
+      const presetBtns = document.querySelectorAll('.drift-preset-btn');
+      const commitBtn = document.getElementById('btn-fire-rebalance');
+      const saveBtn = document.getElementById('btn-save-params');
+      const sweepBtn = document.getElementById('btn-quick-sweep');
+
+      if (slider && display) {
+        slider.addEventListener('input', (e) => {
+          display.textContent = '±' + parseFloat(e.target.value).toFixed(1) + '% Band';
+        });
+      }
+
+      presetBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const val = btn.getAttribute('data-val');
+          if (slider && display) {
+            slider.value = val;
+            display.textContent = '±' + parseFloat(val).toFixed(1) + '% Band';
+          }
+          presetBtns.forEach(b => {
+            b.classList.remove('bg-primary-container', 'text-on-primary-container', 'font-bold');
+            b.classList.add('bg-surface-container', 'text-on-surface-variant');
+          });
+          btn.classList.add('bg-primary-container', 'text-on-primary-container', 'font-bold');
+          btn.classList.remove('bg-surface-container', 'text-on-surface-variant');
+        });
+      });
+
+      if (commitBtn) {
+        commitBtn.addEventListener('click', () => {
+          commitBtn.disabled = true;
+          const origText = commitBtn.innerHTML;
+          commitBtn.innerHTML = '<span class="material-symbols-outlined text-[20px] animate-spin">refresh</span><span>Routing orders via MEV-Relay...</span>';
+          setTimeout(() => {
+            commitBtn.innerHTML = '<span class="material-symbols-outlined text-[20px] text-secondary">check_circle</span><span>Sweep Settled & Verified!</span>';
+            setTimeout(() => {
+              commitBtn.innerHTML = origText;
+              commitBtn.disabled = false;
+            }, 3000);
+          }, 1400);
+        });
+      }
+
+      if (sweepBtn) {
+        sweepBtn.addEventListener('click', () => {
+          if (commitBtn) commitBtn.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        });
+      }
+
+      if (saveBtn) {
+        saveBtn.addEventListener('click', () => {
+          const original = saveBtn.innerHTML;
+          saveBtn.innerHTML = '<span class="material-symbols-outlined text-[18px] text-secondary">done</span><span>Parameters Locked</span>';
+          setTimeout(() => {
+            saveBtn.innerHTML = original;
+          }, 2000);
+        });
+      }
+    })();
+  </script>
+</div></main></div></body></html>

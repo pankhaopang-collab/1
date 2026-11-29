@@ -1,0 +1,8 @@
+{
+  "name": "APEX QUANT — Institutional Workstation",
+  "description": "Institutional portfolio rebalancing, crisis stress testing, and algorithmic execution workstation.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
